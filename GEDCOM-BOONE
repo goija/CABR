@@ -1,0 +1,332 @@
+0 HEAD
+1 SOUR User-provided text
+2 NAME Gemini AI Interpreter
+1 FILE BOONE_FAMILY.GED
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 NOTE Dit GEDCOM-bestand is een interpretatie van een beschrijvende tekst over de familie Boone.
+1 NOTE Etymologie: De naam Boone kan een bijnaam zijn (verwijzend naar een bonenteler of de boon zelf) of een patroniem afgeleid van Boudewijn.
+
+0 @I1@ INDI
+1 NAME Willem /Boone/
+1 EVEN
+2 TYPE Early Mention
+2 DATE 1430
+2 PLAC Axel, Zeeland, Nederland
+
+0 @I2@ INDI
+1 NAME Jan Jacobsz /Boone/
+1 NOTE Het patroniem 'Jacobsz' suggereert dat zijn vaders naam Jacob was.
+1 EVEN
+2 TYPE Early Mention
+2 DATE 1595
+2 PLAC Baarland, Zeeland, Nederland
+
+0 @F1@ FAM
+1 HUSB @I3@
+1 CHIL @I4@
+1 CHIL @I5@
+1 CHIL @I6@
+1 CHIL @I7@
+1 CHIL @I8@
+1 CHIL @I9@
+
+0 @I3@ INDI
+1 NAME Engel /Boone/
+1 FAMS @F1@
+1 RESI
+2 PLAC Goes, Zeeland, Nederland
+1 NOTE Mogelijke familieleden genoemd in de bron: Adriaan, Soetjen en Geertruyt Boone.
+
+0 @I4@ INDI
+1 NAME Adriana /Boone/
+1 SEX F
+1 BAPM
+2 DATE BET 1642 AND 1655
+2 PLAC Goes, Zeeland, Nederland
+1 FAMC @F1@
+
+0 @I5@ INDI
+1 NAME Johanna /Boone/
+1 SEX F
+1 BAPM
+2 DATE BET 1642 AND 1655
+2 PLAC Goes, Zeeland, Nederland
+1 FAMC @F1@
+
+0 @I6@ INDI
+1 NAME Adriaan /Boone/
+1 SEX M
+1 BAPM
+2 DATE BET 1642 AND 1655
+2 PLAC Goes, Zeeland, Nederland
+1 FAMC @F1@
+
+0 @I7@ INDI
+1 NAME Joannes /Boone/
+1 SEX M
+1 BAPM
+2 DATE BET 1642 AND 1655
+2 PLAC Goes, Zeeland, Nederland
+1 FAMC @F1@
+
+0 @I8@ INDI
+1 NAME Martina /Boone/
+1 SEX F
+1 BAPM
+2 DATE BET 1642 AND 1655
+2 PLAC Goes, Zeeland, Nederland
+1 FAMC @F1@
+
+0 @I9@ INDI
+1 NAME Pieter /Boone/
+1 SEX M
+1 BAPM
+2 DATE BET 1642 AND 1655
+2 PLAC Goes, Zeeland, Nederland
+1 FAMC @F1@
+
+0 @F2@ FAM
+1 HUSB @I10@
+1 CHIL @I11@
+1 CHIL @I12@
+1 CHIL @I13@
+
+0 @I10@ INDI
+1 NAME Pieter /Boone/
+1 SEX M
+1 BIRT
+2 DATE ABT 1645
+1 DEAT
+2 DATE AFT 1711
+1 OCCU Wijnsteker
+1 OCCU Schepen van Schakerloo en Tholen
+1 OCCU Raadslid
+1 RESI
+2 PLAC Tholen, Zeeland, Nederland
+1 FAMS @F2@
+1 FAMS @F3@
+1 FAMS @F4@
+
+0 @I11@ INDI
+1 NAME Cornelia Pieternella /Boone/
+1 SEX F
+1 BAPM
+2 DATE AFT 1680
+2 PLAC Tholen, Zeeland, Nederland
+1 FAMC @F2@
+
+0 @I12@ INDI
+1 NAME Engel /Boone/
+1 SEX M
+1 BAPM
+2 DATE AFT 1680
+2 PLAC Tholen, Zeeland, Nederland
+1 FAMC @F2@
+
+0 @I13@ INDI
+1 NAME Joannes /Boone/
+1 SEX M
+1 BAPM
+2 DATE AFT 1680
+2 PLAC Tholen, Zeeland, Nederland
+1 FAMC @F2@
+
+0 @F3@ FAM
+1 HUSB @I10@
+1 WIFE @I14@
+1 MARR
+
+0 @I14@ INDI
+1 NAME Cornelia /van der Heyden/
+1 SEX F
+1 FAMS @F3@
+
+0 @F4@ FAM
+1 HUSB @I10@
+1 WIFE @I15@
+1 CHIL @I16@
+1 MARR
+
+0 @I15@ INDI
+1 NAME Catharina /Swaen/
+1 SEX F
+1 FAMS @F4@
+
+0 @I16@ INDI
+1 NAME Martina /Boone/
+1 SEX F
+1 BIRT
+2 DATE 1704
+1 DEAT
+2 DATE 1767
+1 FAMC @F4@
+1 FAMS @F5@
+
+0 @F5@ FAM
+1 HUSB @I17@
+1 WIFE @I16@
+1 MARR
+
+0 @I17@ INDI
+1 NAME Anthony /Berckmans/
+1 SEX M
+1 OCCU Stadsmajoor
+1 FAMS @F5@
+
+0 @F6@ FAM
+1 HUSB @I18@
+1 WIFE @I19@
+1 NCHI 12
+1 NOTE Kinderen woonden en werkten in Kruiningen en Yerseke als dienstbode, schippersknecht, werkman en oesterwerker.
+
+0 @I18@ INDI
+1 NAME Abraham /Boone/
+1 SEX M
+1 BIRT
+2 DATE ABT 1843
+1 RESI
+2 PLAC Aardenburg, Zeeland, Nederland
+1 OCCU Arbeider
+1 FAMS @F6@
+
+0 @I19@ INDI
+1 NAME Jacoba /van Iwaarden/
+1 SEX F
+1 FAMS @F6@
+
+0 @F7@ FAM
+1 HUSB @I20@
+1 CHIL @I21@
+
+0 @I20@ INDI
+1 NAME Adriaan /Boone/
+1 SEX M
+1 BIRT
+2 DATE 1917
+1 DEAT
+2 DATE 1995
+1 OCCU Hoofdonderwijzer
+1 EVEN
+2 TYPE Tenure
+2 DATE FROM 1949 TO 1961
+2 PLAC Sint-Philipsland, Zeeland, Nederland
+1 FAMS @F7@
+
+0 @I21@ INDI
+1 NAME Jacob Johannes /Boone/
+1 SEX M
+1 BIRT
+2 DATE 1951
+1 DEAT
+2 DATE 1952
+1 FAMC @F7@
+
+0 @F8@ FAM
+1 CHIL @I22@
+1 CHIL @I23@
+1 CHIL @I24@
+
+0 @I22@ INDI
+1 NAME Laurus Pieter /Boone/
+1 SEX M
+1 BIRT
+2 DATE 1901
+2 PLAC Terneuzen, Zeeland, Nederland
+1 DEAT
+2 DATE 1978
+1 BURI
+2 PLAC Sint-Philipsland, Zeeland, Nederland
+1 FAMC @F8@
+
+0 @I23@ INDI
+1 NAME Gommerina /Boone/
+1 SEX F
+1 BIRT
+2 DATE 1898
+1 DEAT
+2 DATE 1977
+1 FAMC @F8@
+
+0 @I24@ INDI
+1 NAME Pieternella Laurina /Boone/
+1 SEX F
+1 BIRT
+2 DATE 1905
+1 DEAT
+2 DATE 1944
+1 FAMC @F8@
+
+0 @I25@ INDI
+1 NAME Ds. L. /Boone/
+1 SEX M
+1 DEAT
+2 DATE 25 APR
+1 OCCU Predikant in de Oud Gereformeerde Gemeente
+1 NOTE Was predikant in Sint-Philipsland (Flupland). Overwoog rond 1907 een fusie met de gemeenten van ds. G.H. Kersten. Zijn eigen verband telde 25 gemeenten. Zijn gemeente had 1216 leden in 1927.
+
+0 @I26@ INDI
+1 NAME Marijnus /Boone/
+1 SEX M
+1 BIRT
+2 DATE ABT 1922
+1 DEAT
+2 DATE 13 APR 1945
+2 PLAC Gevelsberg, Duitsland
+2 AGE 23
+1 BURI
+2 PLAC Ereveld Düsseldorf-Oberbilk, Duitsland
+1 OCCU Distributieambtenaar
+1 NOTE Afkomstig uit Vlissingen, woonde tijdens WOII in Scherpenisse. Werd tewerkgesteld in Duitsland.
+
+0 @I27@ INDI
+1 NAME Willem Anton /de Boone/
+1 SEX M
+1 BIRT
+2 DATE 1911
+2 PLAC Den Haag, Zuid-Holland, Nederland
+1 DEAT
+2 DATE 8 MAR 1945
+2 PLAC Woeste Hoeve, Apeldoorn, Gelderland, Nederland
+2 AGE 34
+2 NOTE Geëxecuteerd
+1 OCCU Tekenaar bij het Kadaster
+1 RESI
+2 PLAC Zutphen, Gelderland, Nederland
+1 NOTE Lid van de Knokploeg Laren-Noord tijdens de oorlog. Gearresteerd na vermoedelijk verraad en gevangengezet in De Oxerhof.
+
+0 @I28@ INDI
+1 NAME A.J. /Boon/
+1 OCCU Leraar in de wis- en natuurkunde
+1 RESI
+2 PLAC Arnhem, Gelderland, Nederland
+
+0 @I29@ INDI
+1 NAME Josina Hendrina /Boon/
+1 SEX F
+1 BIRT
+2 DATE 24 NOV 1889
+2 PLAC Sint-Annaland, Zeeland, Nederland
+
+0 @F9@ FAM
+1 HUSB @I30@
+1 WIFE @I31@
+1 MARR
+
+0 @I30@ INDI
+1 NAME Albertus Dirk (Dirk) /Boone/
+1 SEX M
+1 BIRT
+2 DATE 1922
+1 DEAT
+2 DATE 1991
+1 FAMS @F9@
+
+0 @I31@ INDI
+1 NAME Arendje Elizabeth (Aart) /Lindhout/
+1 SEX F
+1 FAMS @F9@
+
+0 TRLR
